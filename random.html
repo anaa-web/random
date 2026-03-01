@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Quà random</title>
+</head>
+
+<body style="text-align:center; font-family:sans-serif;">
+
+<h1>Chúc mừng bạn 🎉</h1>
+
+<img id="giftImage" width="300">
+
+<script>
+
+const voucher = "https://drive.google.com/uc?export=view&id=1sEbeAKUhkaUMKilOrJDC1CZ4CBFo5cwQ";
+
+const gifts = [
+"https://drive.google.com/uc?export=view&id=1ULXYJH2SYULREl98yMoZLHw8uV9APSoN",
+"https://drive.google.com/uc?export=view&id=1XUSyiqnR2ETC6o3NeUgmTgyj8xVcaXfD",
+"https://drive.google.com/uc?export=view&id=1XUSyiqnR2ETC6o3NeUgmTgyj8xVcaXfD",
+"https://drive.google.com/uc?export=view&id=1ULXYJH2SYULREl98yMoZLHw8uV9APSoN",
+"https://drive.google.com/uc?export=view&id=1V778jHIKJA4tAdPqSrZebG7d-mvX7ndW"
+];
+
+const r = Math.random();
+
+let selectedImage;
+
+if (r < 0.6) {
+    selectedImage = voucher;
+} else {
+    const randomIndex = Math.floor(Math.random() * gifts.length);
+    selectedImage = gifts[randomIndex];
+}
+
+document.getElementById("giftImage").src = selectedImage;
+
+</script>
+
+</body>
+</html>
